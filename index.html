@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>皮卡丘123123121sdadsad121321｜個人履歷網站</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background: #f4f6fb; color: #303747; line-height: 1.8;
+    }
+    header {
+      background: #526b9b; color: white; padding: 45px 20px; text-align: center;
+    }
+    header h1 { font-size: 2.2rem; margin-bottom: 10px; }
+    header p { font-size: 1rem; color: #e8edfa; }
+    nav {
+      background: white; padding: 15px; text-align: center; position: sticky;
+      top: 0; z-index: 10; box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    nav a {
+      color: #526b9b; text-decoration: none; margin: 0 15px; font-weight: bold;
+    }
+    nav a:hover, nav a:focus { color: #d17b67; text-decoration: underline; }
+    .container { max-width: 1050px; margin: 35px auto; padding: 0 20px; }
+    .layout { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; }
+    section {
+      background: white; padding: 25px; border-radius: 14px; margin-bottom: 25px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    }
+    h2 {
+      color: #526b9b; font-size: 1.4rem; margin-bottom: 18px;
+      border-bottom: 2px solid #e8edf7; padding-bottom: 8px;
+    }
+    h3 { color: #384967; margin-bottom: 8px; }
+    .skill-list { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skill {
+      background: #eaf0fb; color: #526b9b; padding: 7px 14px;
+      border-radius: 20px; font-size: 0.9rem;
+    }
+    .project { border-left: 4px solid #8299c3; padding-left: 15px; margin-bottom: 22px; }
+    .project:last-child { margin-bottom: 0; }
+    .project p { color: #626b7b; }
+    .details {
+      display: none; margin-top: 12px; padding: 12px;
+      background: #f4f6fb; border-radius: 8px; color: #505b70;
+    }
+    .details.show { display: block; }
+    button {
+      margin-top: 12px; padding: 8px 16px; background: #526b9b; color: white;
+      border: none; border-radius: 7px; cursor: pointer; font-size: 0.9rem;
+      font-family: inherit;
+    }
+    button:hover { background: #3d527d; }
+    button:focus-visible { outline: 3px solid #d17b67; outline-offset: 3px; }
+    footer { text-align: center; padding: 25px; color: #7b8493; font-size: 0.9rem; }
+    @media (max-width: 700px) {
+      header h1 { font-size: 1.8rem; }
+      .layout { grid-template-columns: 1fr; }
+      nav a { display: inline-block; margin: 4px 8px; font-size: 0.9rem; }
+      .container { margin: 20px auto; }
+      section { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>皮卡丘123123123 借錢   皮卡丘跟廟挖種子說 皮卡皮卡 種子種子~  皮卡丘去跟小火龍借錢 火龍火龍~ 皮卡找傑尼歸借錢 不要!</h1>
+    <p>多媒體系大一｜學習網頁設計與資料整理</p>
+  </header>
+
+  <nav aria-label="頁面導覽">
+    <a href="#about">關於我</a>
+    <a href="#skills">專業技能</a>
+    <a href="#projects">作品展示</a>
+  </nav>
+
+  <main class="container">
+    <div class="layout">
+      <div>
+        <section id="about">
+          <h2>關於我</h2>
+          <p>
+            你好，我是皮卡丘，目前就讀多媒體系一年級。
+            正在學習用網頁呈現資料，對網頁設計、資料整理
+            與數位工具應用充滿興趣。
+          </p>
+        </section>
+
+        <section id="skills">
+          <h2>專業技能</h2>
+          <div class="skill-list">
+            <span class="skill">HTML 基礎</span>
+            <span class="skill">CSS 基礎</span>
+            <span class="skill">Google Sheets</span>
+            <span class="skill">簡報設計</span>
+          </div>
+        </section>
+      </div>
+
+      <div>
+        <section id="projects">
+          <h2>作品展示</h2>
+
+          <article class="project">
+            <h3>作品 1：校園活動資訊頁</h3>
+            <p>
+              整理校園活動的日期與地點，
+              使用 HTML 和 CSS 製作手機也能閱讀的單頁網站。
+            </p>
+            <button type="button" class="toggle-btn" aria-expanded="false"
+              aria-controls="detail1" data-target="detail1">展開作品細節</button>
+            <div class="details" id="detail1">
+              <p><strong>使用工具：</strong>HTML、CSS</p>
+              <p><strong>作品內容：</strong>將活動資訊分類整理，讓使用者能快速找到活動日期與地點，並透過響應式排版提升手機閱讀體驗。</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <h3>作品 2：筆電採購比較表</h3>
+            <p>
+              使用 Google Sheets 核對三款筆電的規格、
+              成本與保固，並整理出改選條件。
+            </p>
+            <button type="button" class="toggle-btn" aria-expanded="false"
+              aria-controls="detail2" data-target="detail2">展開作品細節</button>
+            <div class="details" id="detail2">
+              <p><strong>使用工具：</strong>Google Sheets</p>
+              <p><strong>作品內容：</strong>比較三款筆電的硬體規格、購買成本及保固條件，整理不同需求下的選擇依據，並設定需要更換採購選項的條件。</p>
+            </div>
+          </article>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 皮卡丘｜個人履歷網站（虛構資料）</p>
+  </footer>
+
+  <script>
+    const toggleButtons = document.querySelectorAll(".toggle-btn");
+
+    toggleButtons.forEach(function(button) {
+      button.addEventListener("click", function() {
+        const targetId = button.dataset.target;
+        const details = document.getElementById(targetId);
+        const isExpanded = button.getAttribute("aria-expanded") === "true";
+
+        details.classList.toggle("show", !isExpanded);
+        button.setAttribute("aria-expanded", String(!isExpanded));
+        button.textContent = isExpanded ? "展開作品細節" : "收合作品細節";
+      });
+    });
+  </script>
+</body>
+</html>
